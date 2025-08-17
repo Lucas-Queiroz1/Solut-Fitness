@@ -1,0 +1,209 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: white;
+}
+
+header{
+    background-color: black;
+}
+
+.menu{
+    max-width: 500px;
+    min-width: 300px;
+    margin: auto;
+}
+
+@media (max-width: 500px) {
+      .menu {
+        display: none;
+      }
+    }
+
+header > nav.menu{
+    text-align: center;
+    padding: 15px;
+}
+
+header > h1{
+    padding: 30px;
+    color: rgb(231, 53, 8);
+    text-align: center;
+    font-size: 37px;
+}
+
+header > .menu > a{
+    font-size: 20px;
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+}
+
+header > .menu > a:hover{
+    text-decoration: underline;
+}
+
+p{
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+img{
+    border-radius: 20px;
+}
+
+#main2{
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+}
+
+h2{
+    font-size: 35px;
+    color: white;
+}
+
+h2 > a{
+    font-size: 30px;
+    color: red;
+}
+
+h2 > a:hover{
+    text-decoration: none;
+}
+
+p{
+    color: white;
+    font-size: 20px;
+}
+
+.mensalidades{
+    background-color: black;
+    columns: 3;
+    margin: auto;
+    width: 1000px;
+}
+
+main > div{
+    text-align: center;
+}
+
+hr{
+    background-color: gray;
+}
+
+main#instalacoes{
+    background-color: black;
+}
+
+main#instalacoes > h2{
+    color: red;
+    padding-top: 30px;
+    font-size: 35px;
+    text-align: center;
+}
+
+main#instalacoes > p > img{
+    text-align: center;
+    margin: 20px;
+}
+
+main#instalacoes > p#sobre{
+    margin: auto;
+    text-align: left;
+    max-width: 800px;
+    min-width: 300px;
+}
+
+.container {
+    margin: auto;
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.texto{
+    font-size: 18px;
+}
+
+.imagem{
+    flex: 1;
+    text-align: right;
+}
+
+.imagem > img{
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 768px) {
+      .container{
+        flex-direction: column;
+        text-align: center;
+        }
+      }
+
+.container > .texto > h2{
+    color: black;
+}
+
+.container > .texto > ul > li{
+    text-align: left;
+}
+
+.container> .texto > a > button{
+    background-color: red;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.container> .texto > a > button:hover{
+    border: 1px solid yellow;
+}
+
+footer{
+    background-color: black;
+    text-align: center;
+}
+
+footer > h1{
+    color: white;
+}
+
+footer > hr{
+    margin: auto;
+    max-width: 1000px;
+    min-width: 300px;
+}
+
+footer > div.redessociais{
+    border-radius: 20px;
+    margin: auto;
+    max-width: 300px;
+    padding: 10px;
+    background-color: rebeccapurple;
+    text-decoration: none;
+}
+
+footer > div.redessociais:hover{
+    border: 1px solid yellow;
+}
+
+footer > div.redessociais > a{
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+footer > div.redessociais > a:hover{
+    color: black;
+    text-decoration: underline;
+}
